@@ -1,7 +1,9 @@
 # Preview
 ![alt text](https://github.com/Rifqi2007c/hyprland/blob/main/screenshot_09062026_222932.png)
 
-# requirement (Im on archlinux)
+# requirement
+
+# archlinux
  - package installer
 ```
 sudo pacman -S git hyprland waybar network-manager-applet swaync rofi pavucontrol imagemagick fish nwg-look kitty ttf-nerd-fonts-symbols ttf-0xproto-nerd libnotify starship python-pywal grim slurp noto-fonts-cjk hyprpolkitagent xdg-desktop-portal-hyprland awww cava vimix-cursors
@@ -10,17 +12,10 @@ sudo pacman -S git hyprland waybar network-manager-applet swaync rofi pavucontro
 ```
 yay -S ttf-0xproto tela-circle-icon-theme-dracula catppuccin-gtk-theme-macchiato
 ```
-- sttt https://github.com/flick0/sttt
- - set fish as default shell
- - (optional) > thunar neovim libsixel peaclock calcurse htop spotify (the waybar mediaplayer button only work with spotify but you can change that ofcourse)
+- set fish as default zsh
 ```
 sudo pacman -S thunar neovim htop
 ```
-```
-yay -S spotify peaclock calcurse libsixel-git
-```
-   - ![lazyvim](http://www.lazyvim.org/) (if you use neovim)
-   - ![my custom neofetch](https://github.com/Rifqi2007c/neofetch-custom)
 - cd into ~/.config/hypr/scripts and chmod +x everything
 ```
 cd ~/.config/hypr/scripts
