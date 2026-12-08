@@ -3,17 +3,11 @@
 
 # requirement
 
-# archlinux
- - package installer
+# clone the repo
 ```
-sudo pacman -S git hyprland waybar network-manager-applet swaync rofi pavucontrol imagemagick fish nwg-look kitty ttf-nerd-fonts-symbols ttf-0xproto-nerd libnotify starship python-pywal grim slurp noto-fonts-cjk hyprpolkitagent xdg-desktop-portal-hyprland awww cava vimix-cursors
+git clone https://github.com/Rifqi2007c/hyprland.git
 ```
-- AUR helper
-```
-yay -S ttf-0xproto tela-circle-icon-theme-dracula catppuccin-gtk-theme-macchiato
-```
-- set zsh as default shell
-```
+# manual setup
 - cd into ~/.config/hypr/scripts and chmod +x everything
 ```
 cd ~/.config/hypr/scripts
@@ -37,17 +31,13 @@ change rifqi into your username
 
 # changing theme/icon/cursor
 - use GTK Settings(nwg-look)
-  - Widget: catppuccin-machiato-mauve-standard+default
   - default font: 0xProto Nerd Font Regular
   - color scheme: prefer dark
-  - Icon: Tela Circle dracula dark
-  - Cursor: Vimix Cursor - White
+  - cursor: vimix-curosr white
 
 > must have when using hyprland
 > check: https://wiki.hypr.land/Useful-Utilities/Must-have/
  
 # extra
  - [custom firefox css made by me](https://github.com/Rifqi2007c/firefox-css)
-```
-git clone https://github.com/Rifqi2007c/firefox-css.git
-```
+ - [rifqi-fasfetch](https://github.com/Rifqi2007c/rifqi-fastfetch)
