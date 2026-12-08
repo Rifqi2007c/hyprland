@@ -12,9 +12,7 @@ sudo pacman -S git hyprland waybar network-manager-applet swaync rofi pavucontro
 ```
 yay -S ttf-0xproto tela-circle-icon-theme-dracula catppuccin-gtk-theme-macchiato
 ```
-- set fish as default zsh
-```
-sudo pacman -S thunar neovim htop
+- set zsh as default shell
 ```
 - cd into ~/.config/hypr/scripts and chmod +x everything
 ```
