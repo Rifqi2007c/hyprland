@@ -8,6 +8,14 @@
 git clone https://github.com/Rifqi2007c/hyprland.git
 ```
 # manual setup
+- cd into the repo
+```
+cd hyprland
+```
+- copy this repo .config to your home directory
+```
+cp -r .config ~
+```
 - cd into ~/.config/hypr/scripts and chmod +x everything
 ```
 cd ~/.config/hypr/scripts
