@@ -2,6 +2,31 @@
 ![alt text](https://github.com/Rifqi2007c/hyprland/blob/main/screenshot_09062026_222932.png)
 
 # requirement
+- git
+- hyprland
+- waybar
+- network-manager-applet
+- swaync
+- rofi
+- pavucontrol
+- imagemagick
+- nwg-look
+- kitty
+- nerdfonts-symbol
+- 0xProto-nerdfonts
+- libnotify
+- pywal16
+- grim
+- slurp
+- hyprpolkitagent
+- xdg-desktop-portal-hyprland
+- awww
+
+### optional
+- cava
+  - required for audio visualizer in waybar
+  - can bump cpu usage by 1%
+
 
 # clone the repo
 ```
