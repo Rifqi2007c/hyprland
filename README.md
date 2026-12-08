@@ -16,7 +16,7 @@ cd hyprland
 ```
 cp -r .config ~
 ```
-- cd into ~/.config/hypr/scripts and chmod +x everything
+- chmod +x everything in ~/.config/hypr/scripts
 ```
 cd ~/.config/hypr
 sudo chmod -R +x scripts
